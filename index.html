@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Товары из Китая, аудит и инфографика для Wildberries и Ozon — V.R.V</title>
+<meta name="description" content="Байер в Иу: поиск и закупка товара для WB от 8%, минимум 5 000 ₽. Аудит и SEO карточки от 1 500 ₽, бесплатный мини-аудит. Инфографика и видео для карточек.">
+<style>
+:root{
+  --bg:#faf7f5; --card:#ffffff; --ink:#1f1a24; --muted:#6b6472; --line:#ece6e9;
+  --brand:#6b1f7a; --brand-2:#8e2fa0; --accent:#e8692a; --soft:#f4ecf6;
+  --radius:18px; --shadow:0 6px 24px rgba(60,20,70,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+a{color:var(--brand)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:10;background:rgba(250,247,245,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:800;font-size:20px;color:var(--brand);text-decoration:none;letter-spacing:.5px}
+.logo span{color:var(--ink);font-weight:600;font-size:14px;margin-left:8px}
+nav a{color:var(--ink);text-decoration:none;margin-left:20px;font-size:15px}
+nav a:hover{color:var(--brand)}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:14px 24px;border-radius:12px;border:0;cursor:pointer;font-size:16px}
+.btn:hover{filter:brightness(1.06)}
+.btn.ghost{background:transparent;color:var(--brand);border:2px solid var(--brand)}
+.btn.small{padding:9px 16px;font-size:14px}
+section{padding:64px 0}
+h1{font-size:clamp(30px,5vw,50px);line-height:1.1;margin:0 0 18px}
+h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 10px}
+.lead{font-size:19px;color:var(--muted);max-width:620px}
+.sub{color:var(--muted);margin:0 0 32px}
+.hero{background:linear-gradient(135deg,var(--soft),#fff 60%);padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.hero .badges{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 28px}
+.badge{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:14px}
+.hero .wrap>*{min-width:0}
+.hero-img{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.hero-img img,.gallery img{height:auto}
+.hero-img img{width:100%;border-radius:14px;box-shadow:var(--shadow);display:block}
+.hero-img img:nth-child(2){margin-top:36px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.card .ico{width:48px;height:48px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:24px;margin-bottom:14px}
+.card h3{margin:0 0 8px;font-size:20px}
+.card p{margin:0 0 14px;color:var(--muted)}
+.card ul{margin:0 0 18px;padding-left:18px}
+.card li{margin:4px 0}
+.price{margin-top:auto;font-weight:800;font-size:20px;color:var(--brand)}
+.price small{display:block;font-weight:500;font-size:14px;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:s}
+.step{background:#fff;border-radius:var(--radius);padding:22px;border:1px solid var(--line);position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:-14px;left:20px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700}
+.step h4{margin:8px 0 6px}
+.step p{margin:0;color:var(--muted);font-size:15px}
+.china{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.china .wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.check li{list-style:none;padding-left:30px;position:relative;margin:10px 0}
+.check{padding:0;margin:0}
+.check li:before{content:"✓";position:absolute;left:0;top:0;color:#fff;background:var(--accent);width:20px;height:20px;border-radius:50%;font-size:12px;display:grid;place-items:center;margin-top:3px}
+.calc{background:var(--soft);border-radius:var(--radius);padding:24px}
+.calc table{width:100%;border-collapse:collapse;font-size:15px}
+.calc td{padding:8px 0;border-bottom:1px dashed #d9c7de}
+.calc td:last-child{text-align:right;font-weight:600}
+.calc tr:last-child td{border:0;font-size:17px;color:var(--brand);font-weight:800}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.gallery{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.gallery img{flex:0 0 calc(25% - 11px)}
+.gallery img{min-width:0;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block;box-shadow:var(--shadow)}
+.videos{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:28px}
+.videos video{width:100%;border-radius:14px;background:#000;box-shadow:var(--shadow);aspect-ratio:9/16;object-fit:cover}
+table.prices{width:100%;border-collapse:collapse;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+table.prices th,table.prices td{padding:14px 16px;text-align:left;border-bottom:1px solid var(--line)}
+table.prices th{background:var(--brand);color:#fff;font-weight:600}
+table.prices td:nth-child(2){font-weight:700;color:var(--brand);white-space:nowrap}
+.free{display:inline-block;background:#e9f7ee;color:#1e7a3e;border-radius:8px;padding:2px 8px;font-size:13px;font-weight:700}
+details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--muted)}
+.order{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff}
+.order .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
+.order .sub,.order p{color:#eadff0}
+form{background:#fff;color:var(--ink);border-radius:var(--radius);padding:26px;display:grid;gap:14px}
+label{font-size:14px;font-weight:600}
+input,select,textarea{width:100%;padding:12px 14px;border:1px solid #d8d0dc;border-radius:10px;font:inherit;margin-top:6px;background:#fff;color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.order form .form-note{font-size:13px;color:var(--muted);margin:0}
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media (max-width:900px){
+  nav{display:none}
+  .hero .wrap,.china .wrap,.order .wrap{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr 1fr;row-gap:28px}
+  .gallery img{flex-basis:calc(33.33% - 10px)}
+  .videos{grid-template-columns:repeat(3,1fr);gap:10px}
+  section{padding:48px 0}
+}
+@media (max-width:520px){
+  .logo span{display:none}
+  header.top .btn.small{padding:8px 12px;font-size:13px}
+  .hero .btn{display:block;text-align:center;margin-bottom:10px}
+  .steps{grid-template-columns:1fr}
+  .gallery img{flex-basis:calc(50% - 7px)}
+  .videos{grid-template-columns:repeat(2,1fr)}
+  table.prices th,table.prices td{padding:10px 8px;font-size:13px}
+  table.prices td:nth-child(2){white-space:normal}
+  .hero-img img:nth-child(2){margin-top:20px}
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">V.R.V<span>сервис для селлеров</span></a>
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#china">Китай</a>
+      <a href="#works">Работы</a>
+      <a href="#prices">Цены</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn small" href="#order">Оставить заявку</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Товары из Китая, аудит карточек и инфографика для Wildberries и Ozon</h1>
+      <p class="lead">Мы сами продаём на Wildberries и Ozon — поэтому знаем, что реально влияет на продажи. Привезём товар из Иу, проверим карточку и сделаем контент по образцу лидеров категории.</p>
+      <div class="badges">
+        <span class="badge">🏭 Свой партнёр в Иу</span>
+        <span class="badge">📊 Аналитика MPSTATS</span>
+        <span class="badge">🎬 AI-фото и ролики</span>
+        <span class="badge">⏱ Аудит и контент — 1–3 дня</span>
+      </div>
+      <a class="btn" href="#order">Бесплатный мини-аудит карточки</a>
+      &nbsp; <a class="btn ghost" href="#prices">Цены</a>
+    </div>
+    <div class="hero-img">
+      <img src="ny_tree.jpg" alt="Пример AI-фото: новогодние шары на ёлке" width="600" height="800">
+      <img src="ny_cats.jpg" alt="Пример карточки: адвент-календарь с котиками" width="600" height="800">
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Три услуги — одна цель: продажи</h2>
+    <p class="sub">Можно заказать отдельно или вместе: товар из Китая сразу с готовой карточкой.</p>
+    <div class="grid3">
+      <div class="card">
+        <div class="ico">📦</div>
+        <h3>Товар из Китая под ключ</h3>
+        <p>Найдём фабрику в Иу, проверим партию, организуем доставку до Москвы.</p>
+        <ul>
+          <li>Поиск товара по фото или ссылке</li>
+          <li>Расчёт себестоимости и прибыли на WB</li>
+          <li>Фото и видео проверки перед отправкой</li>
+        </ul>
+        <div class="price">8% от закупки<small>мин. 500 ₽ за позицию и 5 000 ₽ за заказ</small></div>
+      </div>
+      <div class="card">
+        <div class="ico">🔍</div>
+        <h3>Аудит и SEO карточки</h3>
+        <p>Разберём, почему карточка не продаёт, и что исправить в первую очередь.</p>
+        <ul>
+          <li>Позиции и ключевые запросы</li>
+          <li>Сравнение с 10 лидерами ниши</li>
+          <li>Новое SEO-название и описание</li>
+        </ul>
+        <div class="price">от 1 500 ₽<small>первый мини-аудит — бесплатно</small></div>
+      </div>
+      <div class="card">
+        <div class="ico">🎬</div>
+        <h3>Инфографика и видео для карточек</h3>
+        <p>Инфографика и видеообложки для карточки, Reels и «Wibes». По требованиям WB, формат 3:4.</p>
+        <ul>
+          <li>Изучаем топ-продавцов категории</li>
+          <li>5–7 слайдов инфографики</li>
+          <li>Видео 15–30 сек с музыкой</li>
+        </ul>
+        <div class="price">от 800 ₽<small>ролик · инфографика от 1 500 ₽</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Как мы работаем</h2>
+    <p class="sub">Сначала оценка, потом работа. Для закупки в Китае товар оплачивается до отгрузки.</p>
+    <div class="steps">
+      <div class="step"><h4>Заявка</h4><p>Пришлите артикул, ссылку или фото товара.</p></div>
+      <div class="step"><h4>Оценка</h4><p>В течение дня — цена, сроки и что именно сделаем.</p></div>
+      <div class="step"><h4>Оплата</h4><p>Через безопасную сделку Kwork.</p></div>
+      <div class="step"><h4>Результат</h4><p>Готовая работа в срок + одна правка бесплатно.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="china" class="china">
+  <div class="wrap">
+    <div>
+      <h2>Байер в Иу: закупка товаров из Китая для маркетплейсов</h2>
+      <p class="sub">Большинство посредников просто покупают. Мы сначала проверяем, будет ли товар зарабатывать на Wildberries.</p>
+      <ul class="check">
+        <li>Партнёр на месте, в Иу — проверяет товар руками</li>
+        <li>Оплата поставщику — по счёту фабрики, с подтверждением; способ оплаты согласуем заранее</li>
+        <li>Доставка через карго или «белая» с документами — на выбор, считаем оба варианта</li>
+        <li>Заранее предупреждаем, если нужен сертификат или декларация (оформление — отдельно, не входит в 8%)</li>
+        <li>Проверяем партию до отправки (фото/видео); найденный брак согласуем с фабрикой на замену или скидку</li>
+      </ul>
+    </div>
+    <div class="calc">
+      <h3 style="margin-top:0">Пример расчёта для партии 200 шт.</h3>
+      <table>
+        <tr><td>Товар у фабрики</td><td>60 000 ₽</td></tr>
+        <tr><td>Доставка до Москвы</td><td>по тарифу карго</td></tr>
+        <tr><td>Наша работа (8% = 4 800 ₽, минимум за заказ)</td><td>5 000 ₽</td></tr>
+        <tr><td>Расчёт прибыли на WB</td><td>в подарок</td></tr>
+      </table>
+      <p class="note">Пример условный. Доставка, пошлины, сертификаты и комиссии платёжных сервисов — отдельно, по факту, с расчётом заранее. Точная цена — после ответа фабрики, обычно 1–2 дня.</p>
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <h2>Наши работы</h2>
+    <p class="sub">Карточки и ролики, которые мы сделали для собственного магазина.</p>
+    <div class="gallery">
+      <img src="g_bow.jpg" alt="Карточка товара: Бант бархатный новогодний на ёлку" loading="lazy" width="600" height="800">
+      <img src="g_minitree.jpg" alt="Карточка товара: Мини-ёлка с декором" loading="lazy" width="600" height="800">
+      <img src="g_santabags.jpg" alt="Карточка товара: Новогодние мешочки для подарков" loading="lazy" width="600" height="800">
+      <img src="g_advent.jpg" alt="Карточка товара: Адвент-календарь с украшениями" loading="lazy" width="600" height="800">
+      <img src="g_dog.jpg" alt="Карточка товара: Статуэтка собака бигль Welcome" loading="lazy" width="600" height="800">
+      <img src="g_autohammock.jpg" alt="Карточка товара: Автогамак для собак" loading="lazy" width="600" height="800">
+      <img src="g_ball.jpg" alt="Карточка товара: Интерактивная игрушка-мяч" loading="lazy" width="600" height="800">
+      <img src="g_roombox.jpg" alt="Карточка товара: Румбокс «Цветочная мастерская»" loading="lazy" width="600" height="800">
+    </div>
+    <div class="videos">
+      <video src="v_elka.mp4" poster="v_elka.jpg" controls preload="none" playsinline></video>
+      <video src="v_shary.mp4" poster="v_shary.jpg" controls preload="none" playsinline></video>
+      <video src="v_advent.mp4" poster="v_advent.jpg" controls preload="none" playsinline></video>
+      <video src="v_busy.mp4" poster="v_busy.jpg" controls preload="none" playsinline></video>
+      <video src="v_lamb.mp4" poster="v_lamb.jpg" controls preload="none" playsinline></video>
+    </div>
+  </div>
+</section>
+
+<section id="prices">
+  <div class="wrap">
+    <h2>Цены</h2>
+    <p class="sub">Цена нашей работы фиксирована. Товар, доставка, пошлины и сертификаты — отдельно, с расчётом заранее.</p>
+    <table class="prices">
+      <tr><th>Услуга</th><th>Цена</th><th>Срок</th></tr>
+      <tr><td>Мини-аудит: 3 главные ошибки карточки</td><td><span class="free">бесплатно</span></td><td>1 день</td></tr>
+      <tr><td>Полный аудит + SEO-название и описание</td><td>1 500 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>Инфографика 5–7 слайдов</td><td>1 500–3 000 ₽</td><td>2–3 дня</td></tr>
+      <tr><td>Ролик для карточки 15–30 сек</td><td>800–1 500 ₽</td><td>1–2 дня</td></tr>
+      <tr><td>Поиск товара в Китае (цена + фабрика)</td><td>1 500 ₽</td><td>2–3 дня</td></tr>
+      <tr><td>Закупка в Китае и организация доставки</td><td>8% (от 300 000 ₽ — 7%), мин. 500 ₽/позиция и 5 000 ₽/заказ</td><td>15–30 дней</td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>Частые вопросы</h2>
+    <details><summary>Вы действительно продаёте на маркетплейсах?</summary><p>Да, у нас свои магазины на Wildberries и Ozon. Все советы проверяем на своих товарах.</p></details>
+    <details><summary>Что с документами и сертификатами на товар из Китая?</summary><p>До закупки проверяем, нужен ли сертификат или декларация для вашей категории, и предупреждаем заранее. Для продажи на WB и Ozon рекомендуем «белую» доставку с документами — посчитаем её стоимость.</p></details>
+    <details><summary>Как платить?</summary><p>Через безопасную сделку на Kwork — деньги поступают нам только после того, как вы приняли работу.</p></details>
+    <details><summary>Что, если результат не понравится?</summary><p>Одна правка входит в цену. Если работа не соответствует заданию — доработаем, или заказ можно отменить по правилам Kwork.</p></details>
+    <details><summary>Нужен ли доступ к личному кабинету?</summary><p>Для аудита и контента — нет, достаточно артикула. Пароли мы никогда не запрашиваем.</p></details>
+  </div>
+</section>
+
+<section id="order" class="order">
+  <div class="wrap">
+    <div>
+      <h2>Оставьте заявку</h2>
+      <p class="sub">Ответим в течение дня. Первый мини-аудит карточки — бесплатно.</p>
+      <p>Или закажите сразу на Kwork:<br>
+        <a style="color:#fff;font-weight:700" href="https://kwork.ru/e-commerce-social-network/55248066" target="_blank" rel="noopener">Наши услуги на Kwork →</a></p>
+    </div>
+    <form id="f">
+      <div><label for="n">Имя</label><input id="n" required autocomplete="name"></div>
+      <div><label for="c">Как с вами связаться (e-mail или телефон)</label><input id="c" required></div>
+      <div><label for="s">Услуга</label>
+        <select id="s">
+          <option>Бесплатный мини-аудит</option>
+          <option>Полный аудит + SEO</option>
+          <option>Инфографика / ролик</option>
+          <option>Товар из Китая</option>
+        </select></div>
+      <div><label for="m">Артикул, ссылка или описание товара</label><textarea id="m" required></textarea></div>
+      <button class="btn" type="submit">Отправить заявку</button>
+      <p class="form-note">Откроется ваша почта с готовым письмом — останется нажать «Отправить». Сайт не сохраняет ваши данные; отправляя письмо, вы соглашаетесь на их обработку для ответа на заявку.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 V.R.V · сервис для селлеров Wildberries и Ozon</span>
+    <a href="mailto:vardeni2000@mail.ru">vardeni2000@mail.ru</a>
+  </div>
+</footer>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=function(id){return document.getElementById(id).value.trim()};
+  var subj='Заявка с сайта: '+v('s');
+  var body='Имя: '+v('n')+'\nКонтакт: '+v('c')+'\nУслуга: '+v('s')+'\n\n'+v('m');
+  location.href='mailto:vardeni2000@mail.ru?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
